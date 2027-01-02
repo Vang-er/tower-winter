@@ -41,3 +41,12 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+# Editor history
+.history/
+
+# KiCad temporary files
+*.lck
+*.kicad_prl
+*-backups/
+_restore_backup_*/
+*-unsaved-export-*
