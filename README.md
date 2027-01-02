@@ -8,8 +8,8 @@ i added a touch pad for special geasuters !!!
 ## screenshots
 complex schematic right ?!
 
-<img src="readme/1.png"/>
+<img src="winter_tower/readme/1.png"/>
 worest routing right ?!
-<img src="readme/2.png"/>
+<img src="winter_tower/readme/2.png"/>
 but a nice pcb shape !!!!
-<img src="readme/3.png"/>
+<img src="winter_tower/readme/3.png"/>
